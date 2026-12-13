@@ -1,0 +1,6 @@
+Student Grade Report
+--------------------
+Name: Ali | Marks: 88 | Grade: A
+Name: Zainab | Marks: 92 | Grade: A
+Name: Usman | Marks: 64 | Grade: C
+Name: Hira | Marks: 45 | Grade: F
